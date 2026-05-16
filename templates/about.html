@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container py-5">
+    <div class="row">
+        <div class="col-md-3 d-none d-md-block">
+            <div class="sticky-top" style="top: 100px;">
+                <h5 class="text-primary mb-3">Documentation</h5>
+                <nav class="nav flex-column about-sidebar">
+                    <a class="nav-link" href="#method">01 Methodology</a>
+                    <a class="nav-link" href="#visual">02 Visual Backbone</a>
+                    <a class="nav-link" href="#audio">03 Audio Stream</a>
+                    <a class="nav-link" href="#metrics">04 Performance</a>
+                </nav>
+            </div>
+        </div>
+
+        <div class="col-md-9">
+            <section id="method" class="mb-5">
+                <h2 class="border-bottom border-secondary pb-2">01. Methodology</h2>
+                <p class="text-secondary fs-5">
+                    Our unified framework employs a dual-stream architecture to cross-verify media integrity. By combining spatial analysis with temporal frequency mapping, we mitigate the weaknesses of single-modality systems.
+                </p>
+            </section>
+
+            <section id="visual" class="mb-5">
+                <h2 class="border-bottom border-secondary pb-2">02. Visual Backbone: Xception</h2>
+                <p>We utilize <strong>Xception (Extreme Inception)</strong>, which replaces standard Inception modules with depthwise separable convolutions. This allows the model to find inconsistencies in the "noise" of GAN-generated pixels.</p>
+                <div class="glass-card mt-3">
+                    <ul class="mb-0">
+                        <li><strong>Input Dimension:</strong> 299x299x3 RGB</li>
+                        <li><strong>Feature Extraction:</strong> 71 Hidden Layers</li>
+                        <li><strong>Loss Function:</strong> Binary Cross-Entropy</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="audio" class="mb-5">
+                <h2 class="border-bottom border-secondary pb-2">03. Audio Stream: LSTM</h2>
+                <p>Deepfake audio often exhibits temporal discontinuities. Our system extracts <strong>40 MFCC coefficients</strong> and passes them through a Long Short-Term Memory (LSTM) network to evaluate sequence consistency.</p>
+            </section>
+        </div>
+    </div>
+</div>
+{% endblock %}

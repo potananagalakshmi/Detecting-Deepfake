@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container py-5">
+    <div class="mb-5 fade-in">
+        <h1 class="display-1 fw-bold main-title">DEEP<br><span class="text-outline">FAKE</span></h1>
+        <p class="lead text-secondary fs-4">Multimodal Intelligence. Real-time Media Authentication.</p>
+    </div>
+
+    <div class="bento-grid">
+        <div class="bento-item item-large glass-card overflow-hidden">
+            <div class="p-4 relative-z">
+                <span class="badge bg-primary mb-2">Visual Stream</span>
+                <h2>Xception Forensics</h2>
+                <p>Detecting pixel-level manipulation and GAN artifacts.</p>
+                <a href="/detector" class="btn btn-cyber mt-3">Access Lab</a>
+            </div>
+            <img src="{{ url_for('static', filename='img/scan_graphic.jpg') }}" class="bento-img">
+        </div>
+
+        <div class="bento-item item-small glass-card d-flex flex-column justify-content-center text-center">
+            <h1 class="text-primary mb-0">94%</h1>
+            <small class="text-uppercase text-secondary">Accuracy</small>
+        </div>
+
+        <div class="bento-item item-medium glass-card">
+            <span class="badge bg-info text-dark mb-2">Acoustic Stream</span>
+            <h3>LSTM Analysis</h3>
+            <p>Mapping MFCC frequencies to detect synthetic prosody.</p>
+            <a href="/detector" class="btn btn-outline-info btn-sm mt-2">Acoustic Lab</a>
+        </div>
+    </div>
+</div>
+{% endblock %}
